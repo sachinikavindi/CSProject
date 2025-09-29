@@ -1,0 +1,984 @@
+.home {
+  min-height: 100vh;
+}
+
+.hero {
+  background: #f8f9fa;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 60px 0;
+  position: relative;
+  min-height: 500px;
+}
+
+.hero-overlay {
+  background: rgba(0, 0, 0, 0.3);
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1;
+}
+
+.hero-overlay .container {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hero-content {
+  display: flex;
+  align-items: center;
+  min-height: 500px;
+}
+
+.hero-left {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hero-left h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  font-weight: bold;
+  color: white;
+  line-height: 1.2;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.hero-left p {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+  color: white;
+  line-height: 1.6;
+  max-width: 500px;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.hero-right {
+  position: relative;
+  height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.product-showcase {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: #f8f9fa;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.showcase-item {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Phone Case Red (Top Right) */
+.phone-case-red {
+  top: 20px;
+  right: 40px;
+  width: 80px;
+  height: 120px;
+}
+
+.phone-case {
+  width: 100%;
+  height: 100%;
+  background: #8B0000;
+  border-radius: 15px;
+  position: relative;
+  transform: rotate(-15deg);
+}
+
+.camera-cutout {
+  position: absolute;
+  top: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 25px;
+  height: 25px;
+  background: #000;
+  border-radius: 5px;
+}
+
+.camera-lens {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 15px;
+  height: 15px;
+  background: #333;
+  border-radius: 50%;
+}
+
+/* Power Bank (Center Right) */
+.power-bank {
+  top: 120px;
+  right: 80px;
+  width: 70px;
+  height: 100px;
+}
+
+.power-bank-device {
+  width: 100%;
+  height: 100%;
+  background: #2E8B57;
+  border-radius: 10px;
+  position: relative;
+  transform: rotate(15deg);
+}
+
+.display {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #90EE90;
+  font-size: 12px;
+  font-weight: bold;
+  font-family: monospace;
+}
+
+.strap {
+  position: absolute;
+  top: -5px;
+  left: 10px;
+  width: 20px;
+  height: 8px;
+  background: #ff6b35;
+  border-radius: 4px;
+}
+
+/* Phone Case MagSafe (Bottom Right) */
+.phone-case-magsafe {
+  bottom: 40px;
+  right: 20px;
+  width: 75px;
+  height: 110px;
+}
+
+.phone-case-magsafe {
+  width: 100%;
+  height: 100%;
+  background: #DC143C;
+  border-radius: 12px;
+  position: relative;
+  transform: rotate(10deg);
+}
+
+.magsafe-ring {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 30px;
+  height: 30px;
+  background: white;
+  border-radius: 50%;
+  border: 2px solid #ccc;
+}
+
+.camera-dual {
+  position: absolute;
+  top: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 20px;
+  height: 15px;
+  background: #000;
+  border-radius: 3px;
+}
+
+.camera-dual::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: -8px;
+  width: 8px;
+  height: 8px;
+  background: #000;
+  border-radius: 50%;
+}
+
+/* Wallet Case (Bottom Left) */
+.wallet-case {
+  bottom: 20px;
+  left: 30px;
+  width: 60px;
+  height: 80px;
+}
+
+.wallet-case {
+  width: 100%;
+  height: 100%;
+  background: #FF8C00;
+  border-radius: 8px;
+  position: relative;
+  transform: rotate(-10deg);
+}
+
+.stitching {
+  position: absolute;
+  top: 10px;
+  left: 5px;
+  right: 5px;
+  height: 2px;
+  background: repeating-linear-gradient(
+    to right,
+    #8B4513 0px,
+    #8B4513 3px,
+    transparent 3px,
+    transparent 6px
+  );
+}
+
+/* Wireless Charger (Far Right) */
+.wireless-charger {
+  top: 60px;
+  right: 10px;
+  width: 50px;
+  height: 50px;
+}
+
+.wireless-charger {
+  width: 100%;
+  height: 100%;
+  background: white;
+  border-radius: 50%;
+  position: relative;
+  border: 3px solid #C0C0C0;
+}
+
+.charger-ring {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 20px;
+  height: 20px;
+  background: #f0f0f0;
+  border-radius: 50%;
+}
+
+.showcase-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.smartwatch {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.phone {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.cable-coiled {
+  grid-column: 2;
+  grid-row: 2;
+}
+
+.cable-braided {
+  grid-column: 1;
+  grid-row: 2;
+}
+
+.charger-white {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  justify-self: end;
+  align-self: end;
+}
+
+.wireless-charger {
+  width: 80px;
+  height: 80px;
+  background: #333;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.smartwatch-device {
+  width: 50px;
+  height: 50px;
+  background: #c0c0c0;
+  border-radius: 25px;
+  position: relative;
+}
+
+.watch-face {
+  width: 100%;
+  height: 100%;
+  background: #2d2d2d;
+  border-radius: 25px;
+  position: relative;
+}
+
+.watch-crown {
+  position: absolute;
+  right: -8px;
+  top: 15px;
+  width: 6px;
+  height: 20px;
+  background: #ff6b35;
+  border-radius: 3px;
+}
+
+.watch-band {
+  position: absolute;
+  top: 10px;
+  left: -10px;
+  right: -10px;
+  height: 30px;
+  background: #1a1a1a;
+  border-radius: 15px;
+}
+
+.phone-device {
+  width: 60px;
+  height: 100px;
+  background: #ff6b35;
+  border-radius: 12px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.phone-screen {
+  width: 90%;
+  height: 90%;
+  background: #000;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 10px;
+}
+
+.charging-text {
+  margin-bottom: 5px;
+}
+
+.battery-level {
+  font-weight: bold;
+}
+
+.coiled-cable {
+  width: 60px;
+  height: 60px;
+  background: #333;
+  border-radius: 50%;
+  position: relative;
+}
+
+.coiled-cable::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 40px;
+  height: 40px;
+  border: 3px solid #555;
+  border-radius: 50%;
+}
+
+.braided-cable {
+  width: 50px;
+  height: 50px;
+  background: #333;
+  border-radius: 8px;
+  position: relative;
+}
+
+.cable-strap {
+  position: absolute;
+  top: -5px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 30px;
+  height: 8px;
+  background: #ff6b35;
+  border-radius: 4px;
+}
+
+.white-charger {
+  width: 60px;
+  height: 60px;
+  background: white;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 8px;
+}
+
+.charger-pad {
+  width: 20px;
+  height: 20px;
+  background: #f0f0f0;
+  border-radius: 50%;
+}
+
+.carousel-indicators {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 30px;
+  position: relative;
+  z-index: 3;
+}
+
+.indicator {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #ddd;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.carousel-navigation {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  transform: translateY(-50%);
+  display: flex;
+  justify-content: space-between;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.carousel-arrow {
+  background: rgba(255, 255, 255, 0.8);
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  font-size: 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  pointer-events: all;
+  z-index: 10;
+}
+
+.carousel-arrow:hover {
+  background: rgba(255, 107, 53, 0.9);
+  color: white;
+}
+
+.carousel-arrow.left {
+  margin-left: 20px;
+}
+
+.carousel-arrow.right {
+  margin-right: 20px;
+}
+
+.carousel-indicators {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 30px;
+}
+
+.indicator {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #ddd;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.indicator.active {
+  background: #ff6b35;
+}
+
+.quick-access {
+  padding: 80px 0;
+  background: white;
+}
+
+.quick-access-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 40px;
+}
+
+.quick-access-item {
+  text-align: center;
+  padding: 40px 20px;
+  background: #f8f9fa;
+  border-radius: 15px;
+  transition: transform 0.3s ease;
+}
+
+.quick-access-item:hover {
+  transform: translateY(-5px);
+}
+
+.access-icon {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.quick-access-item h3 {
+  font-size: 1.5rem;
+  color: #333;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.quick-access-item p {
+  color: #666;
+  margin-bottom: 25px;
+  font-size: 1rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 30px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s;
+  border: 2px solid transparent;
+}
+
+.btn-primary {
+  background: #ff6b35;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #e55a2b;
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: white;
+  border-color: white;
+}
+
+.btn-secondary:hover {
+  background: white;
+  color: #007bff;
+}
+
+.btn-outline {
+  background: transparent;
+  color: #ff6b35;
+  border-color: #ff6b35;
+}
+
+.btn-outline:hover {
+  background: #ff6b35;
+  color: white;
+}
+
+.category-stats {
+  padding: 60px 0;
+  background: white;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+}
+
+.stat-item {
+  text-align: center;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+
+.stat-item:hover {
+  transform: translateY(-5px);
+}
+
+.stat-item h3 {
+  font-size: 1.2rem;
+  color: #333;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.stat-item p {
+  color: #666;
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+/* Category Tiles - redesigned image-based section */
+.category-tiles-section {
+  padding: 60px 0;
+  background: white;
+}
+
+.category-tiles-wrapper {
+  position: relative;
+}
+
+.category-tiles {
+  display: flex;
+  gap: 30px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding: 10px 0;
+}
+
+.category-tiles::-webkit-scrollbar {
+  height: 8px;
+}
+
+.category-tiles::-webkit-scrollbar-thumb {
+  background: #ddd;
+  border-radius: 4px;
+}
+
+.category-tile {
+  text-align: center;
+}
+
+.tile-image {
+  height: 140px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tile-image img {
+  max-width: 130px;
+  max-height: 130px;
+  object-fit: contain;
+}
+
+.tile-image.tile-display img {
+  max-width: 160px;
+}
+
+.tile-title {
+  margin-top: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.tile-subtitle {
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.category-slider-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255,255,255,0.9);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  font-size: 22px;
+  cursor: pointer;
+  z-index: 2;
+}
+
+.category-slider-arrow.left { left: -10px; }
+.category-slider-arrow.right { right: -10px; }
+
+.preowned-section,
+.phone-parts-section,
+.accessories-section {
+  padding: 60px 0;
+  background: #f8f9fa;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-header h2 {
+  font-size: 1.5rem;
+  color: #666;
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+
+.section-header h3 {
+  font-size: 2.5rem;
+  color: #333;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.section-header p {
+  color: #666;
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+}
+
+.brand-tags {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.brand-tags span {
+  background: #333;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-transform: lowercase;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+/* Force 4 columns for specific sections on larger screens */
+.preowned-section .products-grid,
+.phone-parts-section .products-grid {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+@media (max-width: 1024px) {
+  .preowned-section .products-grid,
+  .phone-parts-section .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .preowned-section .products-grid,
+  .phone-parts-section .products-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.featured-products {
+  padding: 80px 0;
+}
+
+.featured-products h2 {
+  text-align: center;
+  margin-bottom: 50px;
+  font-size: 2.5rem;
+  color: #333;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+/* Force 4 columns for Accessories section (renamed featured) */
+.featured-products .products-grid {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+/* Force 4 columns for Most Popular section */
+.popular-products .products-grid {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+@media (max-width: 1024px) {
+  .featured-products .products-grid,
+  .popular-products .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .featured-products .products-grid,
+  .popular-products .products-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.text-center {
+  text-align: center;
+}
+
+.why-shop-section {
+  padding: 80px 0;
+  background: white;
+}
+
+.why-shop-section h2 {
+  text-align: center;
+  margin-bottom: 50px;
+  font-size: 2.5rem;
+  color: #333;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.feature-card {
+  text-align: center;
+  padding: 30px 20px;
+  background: #f8f9fa;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+}
+
+.feature-card h3 {
+  margin-bottom: 15px;
+  color: #333;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.feature-card p {
+  color: #666;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.special-offers {
+  padding: 80px 0;
+  background: #f8f9fa;
+}
+
+.offers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.offer-card {
+  background: white;
+  border-radius: 10px;
+  padding: 30px 20px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+
+.offer-image {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  transition: transform 0.3s ease;
+}
+
+.offer-card:hover .offer-image {
+  transform: scale(1.05);
+}
+
+.offer-card:hover {
+  transform: translateY(-5px);
+}
+
+.offer-card.special {
+  background: #ff6b35;
+  color: white;
+}
+
+.offer-card h3 {
+  margin-bottom: 20px;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.popular-products {
+  padding: 80px 0;
+  background: white;
+}
+
+.popular-products h2 {
+  text-align: center;
+  margin-bottom: 50px;
+  font-size: 2.5rem;
+  color: #333;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 2.5rem;
+  }
+  
+  .hero-content p {
+    font-size: 1rem;
+  }
+  
+  .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .categories-grid,
+  .products-grid,
+  .features-grid,
+  .offers-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .categories-section h2,
+  .featured-products h2,
+  .features-section h2,
+  .special-offers h2 {
+    font-size: 2rem;
+  }
+}
