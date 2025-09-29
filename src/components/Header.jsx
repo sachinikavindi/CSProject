@@ -82,10 +82,14 @@ const Header = () => {
             </div>
 
             <div className="header-actions">
-              {/* User/Login Icon - First icon, links to /login */}
-              <Link to="/login" className="action-btn user-btn" title="Login / Register">
+              {/* User/Login Icon - First icon, opens login modal */}
+              <button
+                className="action-btn user-btn"
+                title="Login / Register"
+                onClick={() => setIsLoginModalOpen(true)}
+              >
                 <User />
-              </Link>
+              </button>
 
               {/* Search Icon */}
               <button className="action-btn search-btn" title="Search">

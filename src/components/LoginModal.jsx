@@ -22,6 +22,9 @@ const LoginModal = ({ isOpen, onClose }) => {
     e.preventDefault();
     // Handle login logic here
     console.log('Login data:', loginData);
+    // Close modal and redirect to dashboard
+    onClose();
+    navigate('/dashboard');
   };
 
   const handleRegisterClick = () => {
